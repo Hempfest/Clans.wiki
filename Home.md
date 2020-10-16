@@ -6,6 +6,11 @@ Ill explain everything ive done with the plugin and how it works.
 
 Each section will be divided by clan actions and explanations.
 
+_**Table of contents:**_
+* [Clan creation](https://github.com/Hempfest/Clans/wiki/Creating-a-clan.)
+* [Clan leaving/disbanding](https://github.com/Hempfest/Clans/wiki/Leaving-a-clan.)
+* [Clan rank management](https://github.com/Hempfest/Clans/wiki/Clan-rank-management.)
+
 ## If you're here as a developer
 Let's learn some quick things to get you started modifying things using clans API and events.
 
