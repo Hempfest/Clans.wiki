@@ -41,7 +41,7 @@ Example of storing a location within a clans metaData:
 					}
 				}
 			} else {
-				clan.messageClan(meta.getId().toString() + "<- Current ID (Temp)");
+				clan.messageClan(meta.getId().toString() + "<- Current ID (Cache)");
 				for (String m : clan.getMembers()) {
 					if (Bukkit.getPlayer(m) != null) {
 						try {
