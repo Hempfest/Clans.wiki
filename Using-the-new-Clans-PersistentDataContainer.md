@@ -18,8 +18,8 @@ Example of storing a location within a clans metaData:
 			// loading from the cache.
 			if (meta == null) {
 				meta = PersistentClan.loadSavedInstance(id);
-				messageClan(meta.getId().toString() + "<- Current ID");
-				for (String m : getMembers()) {
+				clan.messageClan(meta.getId().toString() + "<- Current ID");
+				for (String m : clan.getMembers()) {
 					if (Bukkit.getPlayer(m) != null) {
 
 						try {
@@ -41,8 +41,8 @@ Example of storing a location within a clans metaData:
 					}
 				}
 			} else {
-				messageClan(meta.getId().toString() + "<- Current ID (Temp)");
-				for (String m : getMembers()) {
+				clan.messageClan(meta.getId().toString() + "<- Current ID (Temp)");
+				for (String m : clan.getMembers()) {
 					if (Bukkit.getPlayer(m) != null) {
 						try {
 							Bukkit.getPlayer(m).teleport((Location) new HFEncoded(meta.value()).deserialized());
