@@ -39,6 +39,16 @@
     public void onPlayerShoot(PlayerShootPlayerEvent event) {
             
     }
+
+    @EventHandler
+    public void onTabInsert(TabInsertEvent event) {
+
+    }
+
+    @EventHandler
+    public void onCommand(SubCommandEvent event) {
+
+    }
 ```
 
 **Know your API**
