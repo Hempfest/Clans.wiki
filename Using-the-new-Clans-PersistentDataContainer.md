@@ -4,7 +4,7 @@ Example of storing a location within a clans metaData:
 // Get and check if a clan has meta data through a present HUID.
 		// An HUID is similar to a UUID but only contains 6 characters.
 		// HUID was added to HempCore in version 2.0.6
-		// unlike v2.0.8-R1; v2.0.8-R3 has the advantage of multiple stored objects.
+		// unlike v2.0.8-R1; v2.0.8-R4 has the advantage of multiple stored objects.
 		// using this method is most beneficial as the method getId() should be reserved for clans addons.
 		HUID id = getId(0);
 
