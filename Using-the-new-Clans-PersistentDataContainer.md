@@ -9,7 +9,7 @@ Example of storing a location within a clans metaData:
                 // 
                 // The int id used is the custom one you set when creating the initial meta instance.
                 Clan clan = Clan.clanUtil.getClan(clanID);
-		HUID id = clan.getId(0);
+		HUID id = clan.getId(420);
 
 		// Creating a clan instance to get the location.
 		if (id != null) {
