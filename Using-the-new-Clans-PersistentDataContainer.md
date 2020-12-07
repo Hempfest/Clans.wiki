@@ -86,7 +86,7 @@ Example of storing a location within a clans metaData:
 
                 // Heres an example snippet of how i deleted the instance when i was done using it.
                  Clan clan = HempfestClans.clanManager(p);
-            ClanMeta meta = PersistentClan.loadTempInstance(clan.getId(0));
+            ClanMeta meta = PersistentClan.loadTempInstance(clan.getId(420));
             if (meta != null) {
                 PersistentClan.deleteInstance(meta.getId());
                 lib.sendMessage(p, "&c&oInstance deleted");
