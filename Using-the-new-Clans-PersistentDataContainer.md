@@ -6,11 +6,14 @@ Example of storing a location within a clans metaData:
 		// HUID was added to HempCore in version 2.0.6
 		// unlike v2.0.8-R1; v2.0.8-R4 has the advantage of multiple stored objects.
 		// using this method is most beneficial as the method getId() should be reserved for clans addons.
-		HUID id = getId(0);
+                // 
+                // The int id used is the custom one you set when creating the initial meta instance.
+                Clan clan = Clan.clanUtil.getClan(clanID);
+		HUID id = clan.getId(0);
 
 		// Creating a clan instance to get the location.
 		if (id != null) {
-			messageClan("Value already set retrieving..");
+			clan.messageClan("Value already set retrieving..");
 
 			// Attempting to load from a cached instance.
 			ClanMeta meta = PersistentClan.loadTempInstance(id);
@@ -19,8 +22,8 @@ Example of storing a location within a clans metaData:
 			// loading from the cache.
 			if (meta == null) {
 				meta = PersistentClan.loadSavedInstance(id);
-				messageClan(meta.getId().toString() + "<- Current ID");
-				for (String m : getMembers()) {
+				clan.messageClan(meta.getId().toString() + "<- Current ID");
+				for (String m : clan.getMembers()) {
 					if (Bukkit.getPlayer(m) != null) {
 
 						try {
@@ -35,6 +38,8 @@ Example of storing a location within a clans metaData:
 							// object maintaing the original objects values. Which is what we're using to get the location
 							// back from the meta's string value. Then were simply teleporting our online clan members there.
 							//
+                                                        // Here we're indexing the object array to get our object. This is not done by custom delimiter
+                                                        // but by array position.
 							Bukkit.getPlayer(m).teleport((Location) new HFEncoded(meta.value(0)).deserialized());
 						} catch (IOException | ClassNotFoundException e) {
 							e.printStackTrace();
@@ -42,8 +47,8 @@ Example of storing a location within a clans metaData:
 					}
 				}
 			} else {
-				messageClan(meta.getId().toString() + "<- Current ID (Cache)");
-				for (String m : getMembers()) {
+				clan.messageClan(meta.getId().toString() + "<- Current ID (Cache)");
+				for (String m : clan.getMembers()) {
 					if (Bukkit.getPlayer(m) != null) {
 						try {
 							Bukkit.getPlayer(m).teleport((Location) new HFEncoded(meta.value(0)).deserialized());
@@ -57,7 +62,7 @@ Example of storing a location within a clans metaData:
 			// If an HUID isnt present for the specified clan then they dont yet have any
 			// meta data stored so well make a new instance and save it.
 			PersistentClan metaData = new PersistentClan(clanID);
-			Location base = getBase();
+			Location base = clan.getBase();
 
 			// Well set an object here it can be any serializable object but in this example well
 			// use a clans base location.
@@ -78,5 +83,14 @@ Example of storing a location within a clans metaData:
 
 		// Other things can be accessed staticly aswell through the class PersistentClan
 		// You can delete a stored Instance using PersistentClan.deleteInstance(HUID)
+
+                // Heres an example snippet of how i deleted the instance when i was done using it.
+                 Clan clan = HempfestClans.clanManager(p);
+            ClanMeta meta = PersistentClan.loadTempInstance(clan.getId(0));
+            if (meta != null) {
+                PersistentClan.deleteInstance(meta.getId());
+                lib.sendMessage(p, "&c&oInstance deleted");
+                return true;
+            }
 
 ```
