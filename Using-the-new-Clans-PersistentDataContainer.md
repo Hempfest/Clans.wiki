@@ -1,4 +1,5 @@
-Example of storing a location within a clans metaData:
+Below you'll see a rough usage of the PDC, keep note that you should never have to grab a saved instance to get meta data.
+When creating new meta data you should make sure that you store the temp instance aswell.
 
 ```JAVA
 // Get and check if a clan has meta data through a present HUID.
@@ -19,7 +20,7 @@ Example of storing a location within a clans metaData:
 			ClanMeta meta = PersistentClan.loadTempInstance(id);
 
 			// If the cached instance is null then well try to load a saved instance otherwise
-			// loading from the cache.
+			// loading from the cache. As long as you store a temp instance you should have no need for loading a saved instance.
 			if (meta == null) {
 				meta = PersistentClan.loadSavedInstance(id);
 				clan.messageClan(meta.getId().toString() + "<- Current ID");
@@ -69,6 +70,8 @@ Example of storing a location within a clans metaData:
 			//
 			// The index for the object value stored is for array position.
 			// It's recommended you build the array from 0 up
+                        // There will soon be a clans addons information page. And within the information for each addon using the PDC there
+                        will be information regarding its array position aswell as delimiter within the container.
 			metaData.setValue(base, 0);
 
 			// Save it to the cache
