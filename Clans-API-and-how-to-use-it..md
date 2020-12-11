@@ -70,14 +70,14 @@
     }
 ```
 
-**Know your API**
+**Know your Util**
 
 ```JAVA 
-public Clan clan = new Clan(clanID); //- [Utility class for getting clan information.]
+public Clan clan = new Clan(clanID); //- [A clan object class for getting clan information by clan id.]
 ```
 
 ```JAVA 
-public Claim claim = new Claim(claimID); //- [Utility class for getting information regarding a claim.]
+public Claim claim = new Claim(claimID); //- [A claim object class for getting stats regarding a claim by id.]
 ```
 
 ```JAVA 
