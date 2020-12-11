@@ -19,23 +19,25 @@ Let's learn some quick things to get you started modifying things using clans AP
 ```JAVA
 public class Utility implements Listener {
 
-    List<Player> residents = new ArrayList<>();
+    private List<Player> msgSent = new ArrayList<>();
 
     @EventHandler(priority = EventPriority.HIGH)
       public void onClaimUpdate(ClaimResidentEvent event) {
       event.setClaimTitle("&5Something cool", "%s owns this land");
       Player p = event.getResident();
+      // Checking if the resident is in a claim
       if (event.lastKnownExists()) {
+          // Getting the claim (last known claim = event.getClaim())
           Claim claim = event.getClaim();
           if (!Arrays.asList(claim.getClan().getMembers()).contains(p.getName())) {
-              if (!residents.contains(p)) {
-                  residents.add(p);
+              if (!msgSent.contains(p)) {
+                  msgSent.add(p);
                   claim.getClan().messageClan("&4&lBREACH &6> " + p.getName() + " is traversing clan land.");
               }
           }
       } else {
-          if (residents.contains(p))
-              residents.remove(p);
+          if (msgSent.contains(p))
+              msgSent.remove(p);
       }
      }
 
