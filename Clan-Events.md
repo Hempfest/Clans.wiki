@@ -68,3 +68,64 @@
 
     }
 ```
+
+## Making a bukkit event using the clans event builders
+
+(Event builders are redundant to some, but its a way to automatically structure your custom event with clans utilities like StringLibrary and ClanUtil)
+
+```JAVA
+public class CustomNamedEvent extends ClanEventBuilder {
+
+	private static final HandlerList handlers = new HandlerList();
+
+	@Override
+	public HandlerList getHandlers() {
+		return handlers;
+	}
+
+	@Override
+	public ClanUtil getUtil() {
+		return Clan.clanUtil;
+	}
+
+	@Override
+	public StringLibrary stringLibrary() {
+		return Clan.clanUtil;
+	}
+
+	public static HandlerList getHandlerList() {
+		return handlers;
+	}
+}
+```
+(**Creating an asynchronous event**)
+
+```JAVA
+public class CustomNamedEvent extends AsyncClanEventBuilder {
+
+	private static final HandlerList handlers = new HandlerList();
+        
+        public CustomNamedEvent(boolean isAsync) {
+            super(isAsync);
+        }
+        
+	@Override
+	public HandlerList getHandlers() {
+		return handlers;
+	}
+
+	@Override
+	public ClanUtil getUtil() {
+		return Clan.clanUtil;
+	}
+
+	@Override
+	public StringLibrary stringLibrary() {
+		return Clan.clanUtil;
+	}
+
+	public static HandlerList getHandlerList() {
+		return handlers;
+	}
+}
+```
