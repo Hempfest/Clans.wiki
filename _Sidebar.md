@@ -8,6 +8,7 @@ _**Table of contents:**_
 - [**Developers**](https://github.com/Hempfest/Clans/wiki)
     - [API introduction](https://github.com/Hempfest/Clans/wiki/Clans-API-and-how-to-use-it.)
     - [Persistent Clan Data](https://github.com/Hempfest/Clans/wiki/Using-the-new-Clans-PersistentDataContainer)
+    - [Clan Events](https://github.com/Hempfest/Clans/wiki/Clan-Events)
 
 ![](https://i.imgur.com/9Tu9JAN.png)
 Need back to the spigot page? ([CLICK](https://www.spigotmc.org/resources/clans-free-1-12-1-16-re-vamped.78415/))
