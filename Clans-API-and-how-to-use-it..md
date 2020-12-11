@@ -101,7 +101,28 @@ public class Utility implements Listener {
 }
 ```
 
-**Know your Util**
+## Accessing cached clan objects
+
+(Alternative to new instances)
+```JAVA
+// Grabbing a clan object using the player as the key
+Clan clan = HempfestClans.clanManager(player);
+
+// Grabbing a clan object using a clanId as the key
+Clan clan = Clan.clanUtil.getClan(clanId);
+
+// Using stream() to scramble for a result (not sure why but this be how)
+Clan clan = Clan.clanUtil.getClans.stream().filter(c -> Objects.equals(c.getClanID, clanId)).findFirst().orElse(null);
+```
+
+## Retrieving a clan's id or tag
+
+```JAVA
+String id = Clan.clanUtil.getClanID(clanName);
+String tag = Clan.clanUtil.getClanTag(clanId);
+```
+
+## Know your Util
 
 ```JAVA 
 public Clan clan = new Clan(clanID); //- [A clan object class for getting clan information by clan id.]
