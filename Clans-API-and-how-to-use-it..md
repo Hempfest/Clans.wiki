@@ -1,4 +1,4 @@
-##Importing w/ pom
+## Importing w/ pom
 ```
 <repository>
     <id>jitpack.io</id>
@@ -17,7 +17,7 @@
 </dependency>
 ```
 
-##Event List
+## Event List
 ```
     @EventHandler
     public void onClanChat(ClanChatEvent event) {
