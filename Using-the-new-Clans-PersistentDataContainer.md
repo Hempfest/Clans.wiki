@@ -75,7 +75,7 @@
 		// The index for the object value stored is for array position.
 		// It's recommended you build the array from 0 up
 		// There will soon be a clans addons information page. And within the information for each addon using the PDC there
-		// will be information regarding its array position aswell as delimiter within the container.
+		// will be information regarding its delimiter within the container.
 		metaData.setValue(base, 0);
 
 		// Save it to the cache
