@@ -4,16 +4,10 @@
     <id>jitpack.io</id>
     <url>https://jitpack.io</url>
 </repository>
-
-<dependency>
-    <groupId>com.github.Hempfest</groupId>
-    <artifactId>HempCore</artifactId>
-    <version>1.0.6</version>
-</dependency>
 <dependency>
     <groupId>com.github.Hempfest</groupId>
     <artifactId>Clans</artifactId>
-    <version>2.0.8-R4</version>
+    <version>2.0.8-RF</version>
 </dependency>
 ```
 
