@@ -115,10 +115,11 @@ Clan clan = Clan.clanUtil.getClan(clanId);
 Clan clan = Clan.clanUtil.getClans.stream().filter(c -> Objects.equals(c.getClanID, clanId)).findFirst().orElse(null);
 ```
 
-## Retrieving a clan's id or tag
+## Retrieving a clan's ID or Tag
 
 ```JAVA
 String id = Clan.clanUtil.getClanID(clanName);
+
 String tag = Clan.clanUtil.getClanTag(clanId);
 ```
 
@@ -143,3 +144,5 @@ public ClaimUtil claimUtil = new ClaimUtil(); //- [Utility class for setting cla
 ```JAVA 
 public StringLibrary lib = new StringLibrary(); //- [Utility class for handling player messaging and list pagination.]
 ```
+
+***
