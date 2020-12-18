@@ -1,7 +1,5 @@
 ## Importing w/ pom
-```
 [![](https://jitpack.io/v/Hempfest/Clans.svg)](https://jitpack.io/#Hempfest/Clans)
-```
 
 Let's learn some quick things to get you started modifying things using clans API and events.
 
