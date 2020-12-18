@@ -1,14 +1,6 @@
 ## Importing w/ pom
 ```
-<repository>
-    <id>jitpack.io</id>
-    <url>https://jitpack.io</url>
-</repository>
-<dependency>
-    <groupId>com.github.Hempfest</groupId>
-    <artifactId>Clans</artifactId>
-    <version>RELEASE-VERSION</version>
-</dependency>
+[![](https://jitpack.io/v/Hempfest/Clans.svg)](https://jitpack.io/#Hempfest/Clans)
 ```
 
 Let's learn some quick things to get you started modifying things using clans API and events.
