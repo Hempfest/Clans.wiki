@@ -83,7 +83,7 @@ Here you'll find every known command paired with its permission node and usage.
 
 - **`/clan setbase`** - Set your clans Base location.
   - _aliases: `/c`_
-  - _permission:_ `clans.uset`
+  - _permission:_ `clans.use`
 
 - **`/clan demote <Player>`** - Demote a high ranking member.
   - _aliases: `/c`_
