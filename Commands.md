@@ -1,5 +1,8 @@
 Here you'll find every known command paired with its permission node and usage.
 
+## Base commands
+---
+
 - **`/clan create <Tag> <password?>`** - Create a clan optionally with a password.
   - _aliases: `/c`_
   - _permission:_ `clans.use`
@@ -104,6 +107,9 @@ Here you'll find every known command paired with its permission node and usage.
 - **`/clan leave`** - Leave your current clan.
   - _aliases: `/c`_
   - _permission:_ `clans.use`
+
+## Staff commands
+---
 
 - **`/clansadmin reload <configName>`** - Reload a configuration file.
   - _aliases: `/cla`_
