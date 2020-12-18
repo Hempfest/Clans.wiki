@@ -104,3 +104,19 @@ Here you'll find every known command paired with its permission node and usage.
 - **`/clan leave`** - Leave your current clan.
   - _aliases: `/c`_
   - _permission:_ `clans.use`
+
+- **`/clansadmin reload <configName>`** - Reload a configuration file.
+  - _aliases: `/cla`_
+  - _permission:_ `clans.admin.use`
+
+- **`/clansadmin update`** - Updates configuration to the latest plugin version.
+  - _aliases: `/cla`_
+  - _permission:_ `clans.admin.use`
+
+- **`/clan getid <clanTag>`** - Gets the id of a specified clan.
+  - _aliases: `/cla`_
+  - _permission:_ `clans.admin.use`
+
+- **`/clan idmode`** - See the ID of every clan when using /clan info.
+  - _aliases: `/cla`_
+  - _permission:_ `clans.admin.use`
