@@ -7,7 +7,7 @@
 <dependency>
     <groupId>com.github.Hempfest</groupId>
     <artifactId>Clans</artifactId>
-    <version>2.0.8-RF</version>
+    <version>RELEASE-VERSION</version>
 </dependency>
 ```
 
