@@ -113,10 +113,10 @@ Here you'll find every known command paired with its permission node and usage.
   - _aliases: `/cla`_
   - _permission:_ `clans.admin.use`
 
-- **`/clan getid <clanTag>`** - Gets the id of a specified clan.
+- **`/clansadmin getid <clanTag>`** - Gets the id of a specified clan.
   - _aliases: `/cla`_
   - _permission:_ `clans.admin.use`
 
-- **`/clan idmode`** - See the ID of every clan when using /clan info.
+- **`/clansadmin idmode`** - See the ID of every clan when using /clan info.
   - _aliases: `/cla`_
   - _permission:_ `clans.admin.use`
