@@ -1,5 +1,5 @@
 # Welcome to the Clans wiki!
-
+![](https://i.imgur.com/R8G1e1R.png)
 # I used to use this plugin. Why was it remade?
 A lot of code from earlier versions were some of my first experiences developing a plugin.
 Since then i have improved a lot with my Java skills and decided itd be much more effective to
