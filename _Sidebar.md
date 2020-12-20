@@ -14,6 +14,7 @@ _**Table of contents:**_
     - [Persistent Clan Data](https://github.com/Hempfest/Clans/wiki/Using-the-new-Clans-PersistentDataContainer)
     - [Clan Events](https://github.com/Hempfest/Clans/wiki/Clan-Events)
     - [Chat + Commands](https://github.com/Hempfest/Clans/wiki/Chat-Channels)
+---
 - [**Official addons**] Soon to come.
     - [Vaults]
     - [Dynmap]
