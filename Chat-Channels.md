@@ -62,4 +62,4 @@ Below is a small example of creating and using a custom chat channel. Only those
 
 ## Output:
 ---
-            ![](https://i.imgur.com/ELrds2Q.png)
+![](https://i.imgur.com/ELrds2Q.png)
