@@ -13,7 +13,7 @@ _**Table of contents:**_
     - [API introduction](https://github.com/Hempfest/Clans/wiki/Clans-API-and-how-to-use-it)
     - [Persistent Clan Data](https://github.com/Hempfest/Clans/wiki/Using-the-new-Clans-PersistentDataContainer)
     - [Clan Events](https://github.com/Hempfest/Clans/wiki/Clan-Events)
-    - [Custom Chats](https://github.com/Hempfest/Clans/wiki/Chat-Channels)
+    - [Chat + Commands](https://github.com/Hempfest/Clans/wiki/Chat-Channels)
 - [**Official addons**] Soon to come.
     - [Vaults]
     - [Dynmap]
