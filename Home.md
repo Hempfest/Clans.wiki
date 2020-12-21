@@ -17,4 +17,4 @@ Continue to the developer section within the table of contents.
 You can find brief explanations on utility aswell as uses for certain features.
 
 # Custom Chat Channels
-![](https://www.youtube.com/watch?v=Xpejje-8NrY&feature=youtu.be)
+[![CLICK TO VIEW](https://img.youtube.com/vi/Xpejje-8NrY/0.jpg)](https://youtu.be/Xpejje-8NrY)
