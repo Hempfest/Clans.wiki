@@ -15,6 +15,3 @@ Following the table of contents on the right you can learn more about the inform
 ## If you're here as a developer
 Continue to the developer section within the table of contents.
 You can find brief explanations on utility aswell as uses for certain features.
-
-# Custom Chat Channels
-[![CLICK TO VIEW](https://img.youtube.com/vi/Xpejje-8NrY/0.jpg)](https://youtu.be/Xpejje-8NrY)
