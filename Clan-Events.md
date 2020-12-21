@@ -67,6 +67,12 @@
     public void onCommand(SubCommandEvent event) {
 
     }
+
+    // As seen in episode 1 of clans development, create and custom your own chat channels.
+    @EventHandler
+    public void onCommand(CustomChatEvent event) {
+
+    }
 ```
 
 ## Making a bukkit event using the clans event builders
