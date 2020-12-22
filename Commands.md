@@ -1,8 +1,7 @@
 Here you'll find every known command paired with its permission node and usage.
 
-### v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is clans.use
-
 ## Base commands
+*v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is clans.use*
 ---
 
 - **`/clan create <Tag> <password?>`** - Create a clan optionally with a password.
