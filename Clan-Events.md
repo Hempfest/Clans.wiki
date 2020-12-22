@@ -32,7 +32,7 @@
     
     // Modify what happens when a user interacts with claimed land
     @EventHandler
-    public void onClaimInteract(ClaimBuildEvent event) {
+    public void onClaimInteract(ClaimInteractEvent event) {
             
     }
     
