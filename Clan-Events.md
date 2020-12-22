@@ -18,6 +18,12 @@
     public void onPlayerMove(ClaimResidentEvent event) {
         
     }
+
+   // Modify what happens when users enter wilderness (unclaimed-land)
+    @EventHandler
+    public void onPlayerMove(WildernessInhabitantEvent event) {
+        
+    }
     
     // Set custom raidshield titles / time intervals
     @EventHandler
