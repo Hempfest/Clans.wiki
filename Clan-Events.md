@@ -12,7 +12,6 @@
         
     }
 
-    // (Ignored if Clans [Borders] addon is installed)
     // Modify what happens when users enter claimed land
     @EventHandler
     public void onPlayerMove(ClaimResidentEvent event) {
