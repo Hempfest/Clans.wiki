@@ -7,7 +7,7 @@ Let's learn some quick things to get you started modifying things using clans AP
 
 (Example, sends a message to the claim owner that a player is in their claim)
 ```JAVA
-public class Utility implements Listener {
+public class Example implements Listener {
 
     private List<Player> msgSent = new ArrayList<>();
 
@@ -15,8 +15,6 @@ public class Utility implements Listener {
       public void onClaimUpdate(ClaimResidentEvent event) {
       event.setClaimTitle("&5Something cool", "%s owns this land");
       Player p = event.getResident();
-      // Checking if the resident is in a claim
-      if (event.lastKnownExists()) {
           // Getting the claim (last known claim = event.getClaim())
           Claim claim = event.getClaim();
           if (!Arrays.asList(claim.getClan().getMembers()).contains(p.getName())) {
@@ -24,7 +22,6 @@ public class Utility implements Listener {
                   msgSent.add(p);
                   claim.getClan().messageClan("&4&lBREACH &6> " + p.getName() + " is traversing clan land.");
               }
-          }
       } else {
           if (msgSent.contains(p))
               msgSent.remove(p);
