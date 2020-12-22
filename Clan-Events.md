@@ -73,7 +73,7 @@
 
     }
 
-    // As seen in episode 1 of clans development, create and custom your own chat channels.
+    // As seen in episode 1 of clans development, create and customize *your own* chat channels.
     @EventHandler
     public void onCommand(CustomChatEvent event) {
 
