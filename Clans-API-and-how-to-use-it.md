@@ -9,24 +9,24 @@ Let's learn some quick things to get you started modifying things using clans AP
 ```JAVA
 public class Example implements Listener {
 
-    private List<Player> msgSent = new ArrayList<>();
+	private List<Player> msgSent = new ArrayList<>();
 
-    @EventHandler(priority = EventPriority.HIGH)
-      public void onClaimUpdate(ClaimResidentEvent event) {
-      event.setClaimTitle("&5Something cool", "%s owns this land");
-      Player p = event.getResident();
-          // Getting the claim (last known claim = event.getClaim())
-          Claim claim = event.getClaim();
-          if (!Arrays.asList(claim.getClan().getMembers()).contains(p.getName())) {
-              if (!msgSent.contains(p)) {
-                  msgSent.add(p);
-                  claim.getClan().messageClan("&4&lBREACH &6> " + p.getName() + " is traversing clan land.");
-              }
-      } else {
-          if (msgSent.contains(p))
-              msgSent.remove(p);
-      }
-     }
+	@EventHandler(priority = EventPriority.HIGH)
+	public void onClaimUpdate(ClaimResidentEvent event) {
+		event.setClaimTitle("&5Something cool", "%s owns this land");
+		Player p = event.getResident().getPlayer();
+		// Getting the claim object.
+		Claim claim = event.getClaim();
+		List<String> members = Arrays.asList(claim.getClan().getMembers());
+		if (!members.contains(p.getName())) {
+			if (!msgSent.contains(p)) {
+				msgSent.add(p);
+				claim.getClan().messageClan("&4&lBREACH &6> " + p.getName() + " is traversing clan land.");
+			}
+		} else {
+			msgSent.remove(p);
+		}
+	}
 
 }
 ```
