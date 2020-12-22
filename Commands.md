@@ -20,7 +20,7 @@ _v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is 
   - _aliases: `/c`_
   - _permission:_ `clans.use.tag`
 
-- **`/clan color <newColor>`** - Change your clans tag color.
+- **`/clan color <Colors...>`** - Change your clans tag color by color name.
   - _aliases: `/c`_
   - _permission:_ `clans.use.color`
 
