@@ -1,8 +1,8 @@
 # How does it work?
 Let's start off by explaining how the claim titles are going to work as of v2.0.1+
 
-## Claim messages (Bit buggy eh?)
-I've cracked the code and stopped the spam. There is a certain interval of time where past claim ID's are stored. And over time slowly removed. only from the temporary storage of course and there is an exception. Let's say you have some allotted land about 6x6 chunks claimed. IF you traverse within it coming from wilderness the claim message and title (if on) will pop up meaning youre walking into the claim for the first time so its alerting you of the land owner change. If you traverse through all chunks from 1 to 6 in any given order. Once you've been inside the land the message will not send again unless you traverse to wilderness back to the claimed land or to another clans land back to your claimed land. This reduces spam and still alerts players when they're walking into a new claimed chunk. Also i thought i had patched it before release on 2.0.0 but there was a bug where when doing similar things you'd get to a point of pure spam unless you stayed within a wilderness claim. That issue was NO BUENO and was fixed immediately. (No one reported that, did i find it early? :3)
+## Claim messages
+The newly designed claim notification system is extremely lightweight. If you wish to disable claim notification titles there is an option within the configuration. If you wish to customize the titles the only way is through development but there is a tutorial that can be found on Hempfest's youtube channel explaining how to modify the notification event. Once you walk into claimed land and remain traversing that same clans land the title will have only been sent once. Once you cross into another clans territory it will once more send one notification message alerting you of territory change. The same process applies when entering "Wilderness" or "Un-claimed" land if you will.
 
 ## What does the Raid Shield do?
 You can set a custom time interval for the shields on and off period in the config.
