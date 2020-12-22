@@ -9,9 +9,9 @@ Let's learn some quick things to get you started modifying things using clans AP
 ```JAVA
 public class Example implements Listener {
 
-	private List<Player> msgSent = new ArrayList<>();
+	private final List<Player> msgSent = new ArrayList<>();
 
-	@EventHandler(priority = EventPriority.HIGH)
+	@EventHandler(priority = EventPriority.NORMAL)
 	public void onClaimUpdate(ClaimResidentEvent event) {
 		event.setClaimTitle("&5Something cool", "%s owns this land");
 		Player p = event.getResident().getPlayer();
@@ -23,9 +23,12 @@ public class Example implements Listener {
 				msgSent.add(p);
 				claim.getClan().messageClan("&4&lBREACH &6> " + p.getName() + " is traversing clan land.");
 			}
-		} else {
-			msgSent.remove(p);
 		}
+	}
+	
+	@EventHandler(priority = EventPriority.NORMAL)
+	public void onWildUpdate(WildernessInhabitantEvent event) {
+		msgSent.remove(event.getPlayer());
 	}
 
 }
