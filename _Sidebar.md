@@ -1,5 +1,5 @@
 _**Table of contents:**_
-- [**Plugin users**](https://github.com/Hempfest/Clans/wiki)
+- [**Plugin users**](https://github.com/Hempfest/Clans/wiki#if-youre-here-as-a-plugin-user)
     - **Introduction**
         - **I.** | [Clan creation](https://github.com/Hempfest/Clans/wiki/Creating-a-clan.)
         - **II.** | [Clan leaving/disbanding](https://github.com/Hempfest/Clans/wiki/Leaving-a-clan.)
