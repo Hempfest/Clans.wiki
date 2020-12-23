@@ -66,6 +66,18 @@
 
     }
 
+    // Insert information into the /clan info channel
+    @EventHandler
+    public void onInfo(ClanInformationAdaptEvent event) {
+
+    }
+
+    // Insert information into the /clan info <otherClan> channel
+    @EventHandler
+    public void onInfoOther(OtherInformationAdaptEvent event) {
+
+    }
+
     // Insert your own /clan sub-commands
     // All successful code blocks must end with event.setReturn(value);
     @EventHandler
