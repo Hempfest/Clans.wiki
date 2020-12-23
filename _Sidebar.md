@@ -1,12 +1,12 @@
 _**Table of contents:**_
 - [**Plugin users**](https://github.com/Hempfest/Clans/wiki)
-    - [*Introduction*]()
+    - [*Introduction*]
         - **I.** | [Clan creation](https://github.com/Hempfest/Clans/wiki/Creating-a-clan.)
         - **II.** | [Clan leaving/disbanding](https://github.com/Hempfest/Clans/wiki/Leaving-a-clan.)
         - **III.** | [Clan rank management](https://github.com/Hempfest/Clans/wiki/Clan-rank-management.)
         - **IV.** | [Claiming & Raid Shield](https://github.com/Hempfest/Clans/wiki/Claiming-&-Raid-Shield)
         - **V.** | [Clan Power](https://github.com/Hempfest/Clans/wiki/Clan-Power)
-    - [*Setup*]()
+    - [*Setup*]
         - [Commands](https://github.com/Hempfest/Clans/wiki/Commands)
         - [Config](https://github.com/Hempfest/Clans/wiki/Default-Config)
 - [**Developers**](https://github.com/Hempfest/Clans/wiki)
