@@ -8,6 +8,14 @@ _v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is 
   - _aliases: `/c`_
   - _permission:_ `clans.use.create`
 
+- **`/clan request <playerName>`** - Ping an online player to join your clan.
+  - _aliases: `/c`_
+  - _permission:_ `clans.use.request`
+
+- **`/clan block <playerName>`** - Block an online player from pinging you with invites.
+  - _aliases: `/c`_
+  - _permission:_ `clans.use.block`
+
 - **`/clan join <clanName>`** - Join an open clan.
   - _aliases: `/c`_
   - _permission:_ `clans.use.join`
@@ -128,3 +136,8 @@ _v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is 
 - **`/clansadmin idmode`** - See the ID of every clan when using /clan info.
   - _aliases: `/cla`_
   - _permission:_ `clans.admin.use`
+
+## Extra permissions
+- _permission:_ `clans.claim.bypass` : Interaction with unallied claims becomes allowed.
+- _permission:_ `clans.use.chat.CHANNEL_NAME` : Grant permission to a custom chat channel.
+- _permission:_ `clans.create.bypass` : Grant permission to clan creation even if the max clan amount has been reached.
