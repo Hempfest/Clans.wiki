@@ -9,7 +9,7 @@ _**Table of contents:**_
     - **Setup**
         - [Commands](https://github.com/Hempfest/Clans/wiki/Commands)
         - [Config](https://github.com/Hempfest/Clans/wiki/Default-Config)
-- [**Developers**](https://github.com/Hempfest/Clans/wiki)
+- [**Developers**](https://github.com/Hempfest/Clans/wiki#if-youre-here-as-a-developer)
     - [API introduction](https://github.com/Hempfest/Clans/wiki/Clans-API-and-how-to-use-it)
     - [Persistent Clan Data](https://github.com/Hempfest/Clans/wiki/Using-the-new-Clans-PersistentDataContainer)
     - [Clan Events](https://github.com/Hempfest/Clans/wiki/Clan-Events)
