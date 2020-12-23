@@ -17,6 +17,7 @@ _**Table of contents:**_
 ---
 - [**Official addons**] Soon to come.
     - [Vaults]
+    - [Stashes]
     - [Dynmap]
     - [[Villages]](https://github.com/Hempfest/Clans/wiki/Villages-%5BAddon%5D)
     - [Gui+]
