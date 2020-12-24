@@ -60,3 +60,5 @@ An up-to-date copy of the base configuration can always be found [here](https://
 
 ## Translations
 This plugin is designed to be translated easily (aside from the commands themselves) via additions to the `lang` folder under `src/main/resources`. Contributions take the form of `messages_{cc}.properties`, where {cc} corresponds to the appropriate ISO language code (for instance, `ru` for Russian). If you would like to translate please take the time to refer to `messages.properties` in the main resources directory and raise an issue/PR accordingly. Thanks!
+
+Wiki & plugin author: https://www.spigotmc.org/resources/clans-banks-addon-for-clans-free.87018/
