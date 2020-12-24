@@ -16,7 +16,7 @@ _**Table of contents:**_
     - [Chat + Commands](https://github.com/Hempfest/Clans/wiki/Chat-Channels)
 ---
 - [**Official addons**](https://github.com/Hempfest/Clans/wiki/All-official-clans-addons.)
-    - [Vaults]
+    - [[Vaults]](https://github.com/Hempfest/Clans/wiki/Vaults-%5BAddon%5D)
     - [Stashes]
     - [[Dynmap]](https://github.com/Hempfest/Clans/wiki/Dynmap-%5BAddon%5D)
     - [[Villages]](https://github.com/Hempfest/Clans/wiki/Villages-%5BAddon%5D)
