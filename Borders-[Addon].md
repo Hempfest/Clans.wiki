@@ -24,5 +24,6 @@ Commands:
 ``/clan territory | *optional -f <flag>``
 
 ``/clan flags``
+
 ---
 Download: https://www.spigotmc.org/resources/clans-borders-addon-for-clans-free.87037/
