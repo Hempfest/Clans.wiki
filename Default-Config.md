@@ -1,3 +1,6 @@
+
+``If you are running minecraft 1.16+ you can use HEX color codes by going to google searching rgb color picker grabing the HEX value and putting an & symbol in front of it. Have fun using that while formatting 😄 It will make your chat look 🥇 ``
+
 ```YAML
 #
 #----------------------------------,,-----------------------------
