@@ -1,4 +1,4 @@
-This addon enables to implementation with Dynmap API to allow users to render their claim locations on the map render.
+This addon enables the implementation with Dynmap API to allow users to render their claim locations on the map render.
 
 Commands:
 /clan map - Renders all known claims on the dynmap render
