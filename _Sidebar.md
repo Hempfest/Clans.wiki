@@ -22,7 +22,7 @@ _**Table of contents:**_
     - [[Villages]](https://github.com/Hempfest/Clans/wiki/Villages-%5BAddon%5D)
     - [Gui+]
     - [Radar]
-    - [Borders]
+    - [Borders](https://github.com/Hempfest/Clans/wiki/Borders-%5BAddon%5D)
     - [TradingPosts]
     - [[Banks]](https://github.com/Hempfest/Clans/wiki/Banks-%5BAddon%5D)
 ---
