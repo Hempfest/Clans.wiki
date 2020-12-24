@@ -17,7 +17,7 @@ _**Table of contents:**_
 ---
 - [**Official addons**](https://github.com/Hempfest/Clans/wiki/All-official-clans-addons.)
     - [[Vaults]](https://github.com/Hempfest/Clans/wiki/Vaults-%5BAddon%5D)
-    - [Stashes]
+    - [Stashes](https://github.com/Hempfest/Clans/wiki/Stashes-%5BAddon%5D)
     - [[Dynmap]](https://github.com/Hempfest/Clans/wiki/Dynmap-%5BAddon%5D)
     - [[Villages]](https://github.com/Hempfest/Clans/wiki/Villages-%5BAddon%5D)
     - [Gui+]
