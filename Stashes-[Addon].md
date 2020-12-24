@@ -1,3 +1,4 @@
+![](https://i.imgur.com/PmIFNJl.png)
 ![](https://i.gyazo.com/29142c2dfea07a0e594bcb97afb29009.png)
 
 As the title states. This is a companion plugin to [Vaults].
