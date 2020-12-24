@@ -2,7 +2,7 @@
 
 ### Clans[Banks] makes use of the Clans API to bring you seamless access to new Clans features.
 
-On running `/clans help` you'll notice that the following commands are now available:
+On running `/clans` you'll notice that the following commands are now available:
 
 Run `/clan bank` to get information on available Clans[Banks] features.
 ##### Requires `clans.banks.use` or equivalent `.*` syntax
