@@ -15,7 +15,7 @@ _**Table of contents:**_
     - [Clan Events](https://github.com/Hempfest/Clans/wiki/Clan-Events)
     - [Chat + Commands](https://github.com/Hempfest/Clans/wiki/Chat-Channels)
 ---
-- [**Official addons**] Soon to come.
+- [**Official addons**](https://github.com/Hempfest/Clans/wiki/All-official-clans-addons.)
     - [Vaults]
     - [Stashes]
     - [Dynmap]
