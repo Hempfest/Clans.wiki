@@ -1,3 +1,5 @@
+![](https://i.imgur.com/qK7cdu1.png)
+
 ### Clans[Banks] makes use of the Clans API to bring you seamless access to new Clans features.
 
 On running `/clans help` you'll notice that the following commands are now available:
