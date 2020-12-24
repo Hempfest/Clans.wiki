@@ -18,11 +18,11 @@ _**Table of contents:**_
 - [**Official addons**](https://github.com/Hempfest/Clans/wiki/All-official-clans-addons.)
     - [Vaults]
     - [Stashes]
-    - [Dynmap]
+    - [[Dynmap]](https://github.com/Hempfest/Clans/wiki/Dynmap-%5BAddon%5D)
     - [[Villages]](https://github.com/Hempfest/Clans/wiki/Villages-%5BAddon%5D)
     - [Gui+]
     - [Radar]
-    - [Borders](https://github.com/Hempfest/Clans/wiki/Borders-%5BAddon%5D)
+    - [[Borders]](https://github.com/Hempfest/Clans/wiki/Borders-%5BAddon%5D)
     - [TradingPosts]
     - [[Banks]](https://github.com/Hempfest/Clans/wiki/Banks-%5BAddon%5D)
 ---
