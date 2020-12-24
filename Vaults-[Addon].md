@@ -1,3 +1,5 @@
+![](https://i.imgur.com/6x6oSIZ.png)
+
 ### Description
 This plugin gives clans the ability to create double chest (54 slot) sized sharable inventories.
 
