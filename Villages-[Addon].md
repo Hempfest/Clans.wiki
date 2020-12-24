@@ -118,3 +118,4 @@ COMMANDS:
 
   - _|) /village motd_ **"View your villages motd."**
 --------------------------------------------------------
+Download: https://www.spigotmc.org/resources/clans-villages-addon-for-clans-free.87029/
