@@ -1,6 +1,5 @@
 Here you'll find every known command paired with its permission node and usage.
 
-_v2.0.8 not yet released. Only base command permissions for v2.0.7 and below is clans.use_
 ## Base commands
 ---
 
