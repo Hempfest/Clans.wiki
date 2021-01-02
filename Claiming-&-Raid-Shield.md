@@ -12,3 +12,5 @@ It uses minecraft world time. Since there are 24000 ticks in a Minecraft day you
 You can allot a specific amount of clan claims to each user using permission nodes.
 With this even the weakest link of a clan can provide land for the group.
 
+**v2.1.0**+ : ``` Added replacement system for claim.# permission nodes now allowing clan size and power to effect max claim count. (Banks addon: Every $100 deposited buys your claim 3-4 extra claims regardless of current max claim count) - [NOTE: When this option is enabled the same permission nodes that were used before for claim limits per player can now be used as claim hard caps for specified groups! So aim high i suggest giving default groups atleast 100 claims for a hard-cap. Doing that with this option will not give them that amount of claims but instead allow them to achieve it over time while growing the clan.] ```
+
