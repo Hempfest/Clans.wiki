@@ -12,15 +12,27 @@
         
     }
 
+    // Modify what happens when a user attempts to claim land.
+    @EventHandler
+    public void onLandClaim(LandPreClaimEvent event) {
+        
+    }
+
+    // Modify what happens when a user attempts to un-claim land.
+    @EventHandler
+    public void onLandUnClaim(LandUnClaimEvent event) {
+        
+    }
+
     // Modify what happens when users enter claimed land
     @EventHandler
-    public void onPlayerMove(ClaimResidentEvent event) {
+    public void onClaimResidence(ClaimResidentEvent event) {
         
     }
 
    // Modify what happens when users enter wilderness (unclaimed-land)
     @EventHandler
-    public void onPlayerMove(WildernessInhabitantEvent event) {
+    public void onWildernessInhabitance(WildernessInhabitantEvent event) {
         
     }
     
